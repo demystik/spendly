@@ -38,10 +38,10 @@ Designed to help users track expenses, manage budgets, and build healthier spend
 * Theme customization
 
 ## Screenshots
-![alt text](assets/screenshots/unit1.jpg)
-![alt text](assets/screenshots/unit2.jpg)
-![alt text](assets/screenshots/unit3.jpg)
-![alt text](assets/screenshots/unit4.jpg)
+![Spendly app screenshot 1](assets/screenshots/unit1.jpg)
+![Spendly app screenshot 2](assets/screenshots/unit2.jpg)
+![Spendly app screenshot 3](assets/screenshots/unit3.jpg)
+![Spendly app screenshot 4](assets/screenshots/unit4.jpg)
 
 
 ## Tech Stack
@@ -71,22 +71,18 @@ Clone repository:
 git clone https://github.com/demystik/spendly.git
 ```
 
-Install dependencies:
+Enter the project folder and install dependencies:
 
 ```bash
+cd spendly
 flutter pub get
 ```
 
-Run app:
+Configure an isolated Firebase project with Google sign-in and check that `lib/firebase_options.dart` points to that project before running the app. Then run:
 
 ```bash
 flutter run
 ```
-
-## Download
-
-Google Play Store (Testing Version)
-Link:
 
 ## Roadmap
 
